@@ -1,0 +1,301 @@
+/* ================================ */
+/* App Layout                       */
+/* ================================ */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ================================ */
+/* Container (shared)               */
+/* ================================ */
+.container {
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* ================================ */
+/* FORM VIEW                        */
+/* ================================ */
+.form-view {
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+.header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  padding: 28px 24px 20px;
+  text-align: center;
+}
+
+.title {
+  color: #fff;
+  font-size: 1.8rem;
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.form-body {
+  padding: 28px 32px 32px;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  letter-spacing: 0.02em;
+}
+
+.form-group input {
+  padding: 11px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background: #f8f9fa;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #0f3460;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(15, 52, 96, 0.1);
+}
+
+.btn-predict {
+  display: block;
+  width: 100%;
+  margin-top: 26px;
+  padding: 15px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  letter-spacing: 0.03em;
+}
+
+.btn-predict:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(15, 52, 96, 0.35);
+}
+
+.btn-predict:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Error */
+.error-box {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ================================ */
+/* RESULT VIEW — EPA Dark Style     */
+/* ================================ */
+.result-view {
+  background: linear-gradient(180deg, #0a1628 0%, #132744 40%, #1a3a5c 100%);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  padding: 0;
+}
+
+.result-panel {
+  padding: 36px 30px 32px;
+  text-align: center;
+}
+
+/* Gauge */
+.gauge-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.gauge-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.gauge-center-label {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.gauge-category {
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-shadow: 0 0 12px currentColor;
+}
+
+/* Result info */
+.result-info {
+  margin-bottom: 20px;
+}
+
+.result-aqi-label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.result-pm25 {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.result-pm25 strong {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* City info */
+.result-city {
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.result-city h2 {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.result-station {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Forecast row */
+.result-extras {
+  margin-bottom: 28px;
+}
+
+.forecast-row {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.forecast-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.forecast-label {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.forecast-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 8px currentColor;
+}
+
+.forecast-text {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Predict Again button */
+.result-actions {
+  text-align: center;
+}
+
+.btn-predict-again {
+  display: inline-block;
+  padding: 13px 48px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.03em;
+}
+
+.btn-predict-again:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+/* ================================ */
+/* Responsive                       */
+/* ================================ */
+@media (max-width: 520px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .title {
+    font-size: 1.4rem;
+  }
+  .form-body {
+    padding: 20px 18px 24px;
+  }
+  .result-panel {
+    padding: 24px 16px;
+  }
+  .result-city h2 {
+    font-size: 1.2rem;
+  }
+}

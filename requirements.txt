@@ -1,0 +1,8 @@
+pandas
+matplotlib
+requests
+bs4
+flask
+numpy
+xgboost
+sklearn
